@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>縄艺帝国_手工编绳艺术_日本结绳与绳艺生活</title>
+<meta name="description" content="縄艺帝国是专注手工艺结绳与绳艺美学的品牌，分享日本结绳技法、天然麻绳材质、绳艺家居与编绳课程，倡导耐用的绳艺生活方式。">
+<meta name="keywords" content="縄艺帝国,手工编绳,日本结绳,绳艺生活,天然麻绳">
+<link rel="canonical" href="https://www.sheng-yi-diguo.example/">
+<meta property="og:title" content="縄艺帝国_手工编绳艺术_日本结绳与绳艺生活">
+<meta property="og:description" content="縄艺帝国专注手工编绳与日本结绳技法，提供天然麻绳材质、绳艺家居、编绳课程与匠人故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "縄艺帝国",
+  "alternateName": "Sheng Yi Di Guo",
+  "description": "縄艺帝国是专注手工编绳与日本结绳技法的绳艺品牌，涵盖天然麻绳材质、绳艺家居、编绳课程与匠人故事。",
+  "url": "https://www.sheng-yi-diguo.example/",
+  "logo": "https://www.sheng-yi-diguo.example/logo.png",
+  "sameAs": ["https://www.sheng-yi-diguo.example/weibo","https://www.sheng-yi-diguo.example/xiaohongshu"],
+  "foundingDate": "2016-04-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州",
+    "addressCountry": "CN"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#3d4a5c;
+  --paper:#f4f1ea;
+  --paper-2:#e9e4d8;
+  --brand:#8a4b2a;
+  --brand-2:#c2703c;
+  --accent:#2f5d62;
+  --line:#d5cdbe;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,36,48,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,32px);}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,241,234,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.28rem;letter-spacing:.06em;color:var(--ink);}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:8px 12px;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--paper-2);color:var(--brand);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 80% -10%, rgba(194,112,60,.22), transparent 60%),
+    linear-gradient(180deg,#f4f1ea,#ece7db);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,52px);align-items:center;padding:clamp(38px,6vw,86px) 0;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);
+  background:rgba(138,75,42,.10);border:1px solid rgba(138,75,42,.22);
+  padding:5px 14px;border-radius:999px;margin:0 0 18px;
+}
+h1{font-size:clamp(2rem,1.3rem + 3.2vw,3.3rem);line-height:1.22;margin:0 0 18px;letter-spacing:.02em;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.16rem);color:var(--ink-soft);margin:0 0 26px;max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:#753e21;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand);}
+.btn-ghost:hover{background:rgba(138,75,42,.09);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(16px,3vw,34px);flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:18px;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.hero-stats div span{font-size:.86rem;color:var(--ink-soft);}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+.hero-figure figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(27,36,48,.72);color:#f4f1ea;font-size:.8rem;
+  padding:8px 14px;border-radius:10px;backdrop-filter:blur(4px);
+}
+
+/* Sections */
+section{padding:clamp(44px,6vw,84px) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px);}
+.section-head h2{font-size:clamp(1.5rem,1.2rem + 1.4vw,2.15rem);margin:0 0 12px;line-height:1.3;}
+.section-head h2::after{content:"";display:block;width:56px;height:4px;background:var(--brand-2);border-radius:3px;margin-top:14px;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#eeeade;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.2vw,26px);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover figure img{transform:scale(1.06);}
+.card-body{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin:0 0 10px;font-size:1.12rem;line-height:1.45;}
+.card-body p{margin:0 0 14px;color:var(--ink-soft);font-size:.93rem;}
+.tagline{font-size:.78rem;letter-spacing:.06em;color:var(--accent);font-weight:700;margin-bottom:8px;}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:26px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.search-box{display:flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;}
+.search-box input{border:none;outline:none;background:transparent;font-size:.92rem;color:var(--ink);min-width:170px;font-family:inherit;}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:6px 16px;font-size:.86rem;cursor:pointer;font-family:inherit;}
+.search-box button:hover{background:#753e21;}
+.empty-note{display:none;text-align:center;color:var(--ink-soft);padding:26px;border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);}
+
+/* Feature band */
+.feature-band{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,44px);align-items:center;}
+.feature-band figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.feature-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;}
+.feature-list li{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:14px 18px;}
+.feature-list strong{display:block;margin-bottom:4px;color:var(--ink);}
+.feature-list span{color:var(--ink-soft);font-size:.92rem;}
+
+/* Timeline / process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative;transition:border-color .2s,transform .2s;}
+.step:hover{border-color:var(--brand-2);transform:translateY(-4px);}
+.step-num{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:.14em;}
+.step h3{margin:8px 0 8px;font-size:1.04rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* story */
+.story{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,44px);align-items:start;}
+.story p{color:var(--ink-soft);}
+.quote{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow);position:relative;
+}
+.quote::before{content:"“";position:absolute;top:6px;left:16px;font-size:3.4rem;color:rgba(138,75,42,.22);font-family:Georgia,serif;line-height:1;}
+.quote p{margin:0 0 12px;padding-top:14px;color:var(--ink);}
+.quote footer{font-size:.85rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:900px;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:16px 20px;font-size:1rem;font-weight:600;color:var(--ink);font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ic{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--paper-2);color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 20px;}
+.faq-a p{margin:0 0 18px;color:var(--ink-soft);font-size:.94rem;}
+
+/* Codex / 绳结词条 */
+.codex{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,22px);}
+.codex-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:transform .2s,border-color .2s;}
+.codex-card:hover{transform:translateY(-4px);border-color:var(--brand-2);}
+.codex-card h3{margin:0 0 6px;font-size:1.04rem;}
+.codex-card .jp{font-size:.8rem;color:var(--accent);letter-spacing:.08em;margin-bottom:10px;display:block;}
+.codex-card p{margin:0 0 14px;font-size:.9rem;color:var(--ink-soft);min-height:5.4em;}
+.meta-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.act{
+  background:var(--paper);border:1px solid var(--line);border-radius:999px;
+  padding:5px 12px;font-size:.8rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:5px;transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.liked{background:#f6e0d2;border-color:var(--brand-2);color:var(--brand);}
+.act.saved{background:#dde8e6;border-color:var(--accent);color:var(--accent);}
+
+/* Comment */
+.comment-box{max-width:900px;margin-top:18px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;}
+.comment-box h3{margin:0 0 14px;font-size:1.06rem;}
+.comment-item{border-top:1px dashed var(--line);padding:14px 0;font-size:.92rem;}
+.comment-item:first-of-type{border-top:none;}
+.comment-item strong{color:var(--brand);font-size:.88rem;}
+.comment-item p{margin:4px 0 0;color:var(--ink-soft);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--accent),#1f4448);
+  color:#eef4f3;border-radius:22px;padding:clamp(28px,4vw,52px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;margin:0 auto;
+}
+.cta h2{color:#fff;margin:0 0 12px;font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);}
+.cta p{margin:0 0 20px;color:#d5e3e2;font-size:.96rem;}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.cta .btn-primary{background:#fff;color:var(--accent);}
+.cta .btn-primary:hover{background:#e6efee;color:var(--accent);}
+.cta .btn-ghost{border-color:#fff;color:#fff;}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14);}
+
+/* Footer */
+footer.site-footer{background:#1b2430;color:#c8d0da;padding:clamp(34px,5vw,56px) 0 26px;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(18px,3vw,34px);}
+footer.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 12px;}
+footer.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.9rem;}
+footer.site-footer a{color:#c8d0da;}
+footer.site-footer a:hover{color:#f0c9a8;}
+footer.site-footer p{font-size:.9rem;color:#a7b2bf;margin:0 0 10px;}
+.footer-bottom{border-top:1px solid #2e3a4a;margin-top:26px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:#8d99a8;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:#753e21;}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(27,36,48,.55);display:none;place-items:center;z-index:95;padding:20px;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:var(--white);border-radius:18px;max-width:440px;width:100%;padding:26px;
+  box-shadow:0 18px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 10px;font-size:1.1rem;}
+.modal p{margin:0 0 16px;color:var(--ink-soft);font-size:.93rem;}
+.modal input{
+  width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;margin-bottom:14px;color:var(--ink);background:var(--paper);
+}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;}
+.modal-actions button{padding:9px 20px;border-radius:999px;border:1px solid var(--line);background:var(--white);cursor:pointer;font-family:inherit;font-size:.9rem;}
+.modal-actions .ok{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+@media (max-width:1024px){
+  .grid-3,.codex{grid-template-columns:repeat(2,1fr);}
+  .process{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    display:none;padding:10px clamp(14px,3vw,32px) 16px;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:2px;}
+  .main-nav a{padding:11px 12px;border-radius:10px;}
+  .grid-3,.grid-2,.codex,.process,.feature-band,.story,.cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{text-align:left;}
+  .search-box input{min-width:120px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="縄艺帝国 首页">
+      <span class="logo-mark" aria-hidden="true">縄</span>
+      <span>縄艺帝国</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#craft">绳艺美学</a></li>
+        <li><a href="#codex">绳结词条</a></li>
+        <li><a href="#materials">材质与工艺</a></li>
+        <li><a href="#story">匠人故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">手工编绳 · 日本结绳 · 绳艺生活</p>
+        <h1 id="heroTitle">縄艺帝国：把一根麻绳，编成<em>可用的日常</em></h1>
+        <p class="lead">縄艺帝国起于一间不足二十平方米的编绳工坊，专注日本结绳技法与天然麻绳材质的结合。我们相信绳艺不是陈列品，而是能被握在手里、挂在门后、随日子一起变旧的生活器物。从入门编绳课程到绳艺家居定制，縄艺帝国希望让更多人遇见手工编绳的耐看与耐用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#craft">了解绳艺体系</a>
+          <a class="btn btn-ghost" href="#codex">查看绳结词条</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>年编绳教研积累</span></div>
+          <div><strong>68</strong><span>种基础结法整理</span></div>
+          <div><strong>2.6万</strong><span>位学员完成课程</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=900&q=70" alt="縄艺帝国手工编绳工坊中整齐排列的天然麻绳与编好的绳结样品" loading="eager" width="900" height="620">
+        <figcaption>工坊里的麻绳样本：三股、八股与蜡染处理，按粗细与软硬度分区存放。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="craftTitle">绳艺美学：从一根线开始的秩序感</h2>
+        <p>手工编绳最迷人的地方在于，它用最朴素的纤维建立起清晰的秩序。縄艺帝国把日本结绳的结构逻辑拆解成可学习的步骤，也把这种秩序带回家居与随身器物之中。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="用日本结绳技法编成的长寿结挂件，悬挂在木质墙面上" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="card-body">
+            <p class="tagline">日本结绳</p>
+            <h3>结法有秩序，才有耐看</h3>
+            <p>日本结绳讲究受力均匀与收口干净。一个基础结反复练习三十遍，手指才知道绳该在什么时候放松，成品才不会有松散和歪斜。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=70" alt="天然麻绳编织的收纳篮与杯垫放在原木桌面上" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="card-body">
+            <p class="tagline">绳艺家居</p>
+            <h3>让绳索进入生活场景</h3>
+            <p>绳艺家居并不等于粗犷。细麻绳编的杯垫、八股绳挂帘、可承重的编织收纳篮，都是以柔软材质对抗硬质空间的方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="编绳课程中讲师示范双手打结的细节" loading="lazy" width="700" height="440">
+          </figure>
+          <div class="card-body">
+            <p class="tagline">编绳课程</p>
+            <h3>从零基础到能独立收尾</h3>
+            <p>课程以可完成的成品为目标：第一节课做钥匙绳，第三节做手环，第六节做可承重的小挂篮，每一步都能带回家使用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="codexTitle" id="codex">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="codexTitle">绳结词条：可检索的编绳知识库</h2>
+        <p>縄艺帝国把常见结法、材质与工具整理成词条卡片，支持按类别筛选与关键词搜索，方便你在动手之前先弄明白结构。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="词条分类筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="结法" type="button">结法</button>
+          <button class="chip" data-filter="材质" type="button">材质</button>
+          <button class="chip" data-filter="工具" type="button">工具</button>
+          <button class="chip" data-filter="养护" type="button">养护</button>
+        </div>
+        <div class="search-box">
+          <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索绳结词条</label>
+          <input id="q" type="search" placeholder="搜索结法、麻绳、蜡绳…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="codex" id="codexList">
+        <article class="codex-card" data-cat="结法" data-key="本结 基础结 日本结绳">
+          <h3>本结（本結び）</h3>
+          <span class="jp">最基础的收尾结</span>
+          <p>本结是日本结绳里最常用的收尾方式，两绳相压、穿环、拉紧即可。它承力稳定、易解开，适合手环与挂饰的末端处理。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="结法" data-key="平结 方形结 编绳">
+          <h3>平结（平結び）</h3>
+          <span class="jp">手环与挂带主力</span>
+          <p>平结左右交替缠绕，形成平整的方形纹理，是编绳手环和背带最经典的结构。双色绳交替时，纹理会呈现整齐的斜向走势。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">216</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="结法" data-key="芥子结 小疙瘩 装饰结">
+          <h3>芥子结（芥子結び）</h3>
+          <span class="jp">小型装饰收口</span>
+          <p>芥子结像一粒小芥菜籽，体积紧凑，常用于绳端装饰或作为隔珠结。它对手劲要求较高，收得太紧会失去圆润感。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">94</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="材质" data-key="麻绳 天然麻 苎麻 黄麻">
+          <h3>天然麻绳</h3>
+          <span class="jp">黄麻与苎麻纤维</span>
+          <p>麻绳纤维粗、吸湿性好，越用越柔。縄艺帝国常用三股黄麻做家居收纳，用细苎麻做文具与挂饰，颜色从原麻到深褐自然过渡。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">173</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="材质" data-key="蜡绳 防水 编织线">
+          <h3>蜡绳与蜡染棉线</h3>
+          <span class="jp">适合随身配饰</span>
+          <p>蜡处理后的棉绳表面光滑、抗起毛，打结后不易散开，适合手环、项链与钥匙绳。缺点是长时间太阳暴晒会加快蜡层老化。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">141</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="工具" data-key="蜡 打火机 收口 编绳工具">
+          <h3>收口工具组合</h3>
+          <span class="jp">镊子、剪钳与蜂蜡</span>
+          <p>编绳工坊的常备三件：尖头镊子整理绳端，小剪钳修剪余线，蜂蜡用于棉绳收口。工具不贵，但直接决定成品干不干净。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">67</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="工具" data-key="编绳板 固定夹 工作台">
+          <h3>编绳板与固定夹</h3>
+          <span class="jp">稳定张力的小帮手</span>
+          <p>一块带夹子的编绳板能让长绳保持平整张力，尤其在做八股辫与大型挂帘时，省掉大量重新整理的时间。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">52</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="养护" data-key="清洁 防潮 麻绳养护">
+          <h3>麻绳日常养护</h3>
+          <span class="jp">防潮、除尘、避暴晒</span>
+          <p>麻绳怕潮也怕长期直射光。日常用软毛刷除尘，受潮后阴干不要烘烤，收纳时卷起而非折叠，可显著延长使用寿命。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">118</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="codex-card" data-cat="养护" data-key="起毛 修整 褪色 蜡绳">
+          <h3>起毛与褪色处理</h3>
+          <span class="jp">绳艺的旧化美学</span>
+          <p>麻绳用久会起毛、颜色变浅，这是天然纤维的正常变化。轻度起毛可用指腹顺纹压平，不必强行修剪，旧化本身就是绳艺的一部分。</p>
+          <div class="meta-row">
+            <button class="act like" type="button" aria-pressed="false">♡ 有用 <span class="num">86</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的词条，试试「麻绳」「平结」或「养护」。</p>
+
+      <div class="comment-box" id="commentBox">
+        <h3>编绳者留言 <small style="font-weight:400;color:var(--ink-soft);font-size:.82rem;">（点击展开/收起）</small></h3>
+        <button class="act" type="button" id="toggleComments" aria-expanded="false">展开 3 条留言</button>
+        <div id="commentList" style="display:none;">
+          <div class="comment-item">
+            <strong>林一舟 · 杭州</strong>
+            <p>照着本结练了半小时，终于明白为什么以前手环老是散——收口时少压了一道。</p>
+          </div>
+          <div class="comment-item">
+            <strong>周阿沅 · 成都</strong>
+            <p>黄麻绳做收纳篮真的耐用，就是手上会有点毛刺感，建议新手先试蜡绳。</p>
+          </div>
+          <div class="comment-item">
+            <strong>陈予 · 厦门</strong>
+            <p>词条里的工具组合很实用，镊子和蜂蜡这两样帮了我大忙。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="materials" aria-labelledby="materialsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="materialsTitle">材质与工艺：让绳艺成品经得起时间</h2>
+        <p>縄艺帝国在选材上有近乎固执的标准：纤维来源清楚、处理方式环保、成品可修复。我们更在意一件绳艺作品五年之后的样子。</p>
+      </div>
+      <div class="feature-band">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=70" alt="工坊内悬挂的不同粗细天然麻绳与编绳半成品" loading="lazy" width="900" height="600">
+          <figcaption style="font-size:.82rem;color:var(--ink-soft);padding:10px 2px 0;">按粗细编号的麻绳架，是縄艺帝国每批订单配线的起点。</figcaption>
+        </figure>
+        <ul class="feature-list">
+          <li><strong>纤维分级</strong><span>同一批麻绳按纤维长度与粗细分级，编织用长纤维，收边用短纤维，减少成品毛刺。</span></li>
+          <li><strong>环境处理</strong><span>麻绳采用低碱处理，蜡绳使用天然蜂蜡，避免化学蜡层带来的硬脆感。</span></li>
+          <li><strong>张力标准</strong><span>每款成品设定拉力区间，手环可承受日常拉扯，挂篮单点承重不低于三公斤。</span></li>
+          <li><strong>可修复结构</strong><span>绳结不做永久封胶，保留可拆解可能，断裂后能补绳、续编，而不是整件报废。</span></li>
+        </ul>
+      </div>
+
+      <div style="margin-top:clamp(28px,4vw,48px);">
+        <h3 style="font-size:1.16rem;margin:0 0 16px;">从选绳到成品的四道工序</h3>
+        <div class="process">
+          <div class="step">
+            <span class="step-num">STEP 01</span>
+            <h3>选绳与试拉</h3>
+            <p>按用途确定粗细与材质，先做二十厘米试拉，观察回弹和起毛情况，再决定是否上蜡。</p>
+          </div>
+          <div class="step">
+            <span class="step-num">STEP 02</span>
+            <h3>定位与编结</h3>
+            <p>用编绳板固定张力，按结构图逐层编结，每完成两步回拉一次确认形状不偏。</p>
+          </div>
+          <div class="step">
+            <span class="step-num">STEP 03</span>
+            <h3>收口与修整</h3>
+            <p>绳端用本结或蜡绳收口，修剪余线后以指腹压平，检查每个结的朝向是否一致。</p>
+          </div>
+          <div class="step">
+            <span class="step-num">STEP 04</span>
+            <h3>试用与留样</h3>
+            <p>成品先在工坊内部试用两周，记录变化，再作为标准样保留，后续补货以样为准。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="story" aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <div>
+        <div class="section-head">
+          <h2 id="storyTitle">匠人故事：縄艺帝国的十二年</h2>
+        </div>
+        <p>2014 年，縄艺帝国还只是城郊一间堆满绳卷的小屋。最初的动机很朴素——买到的手编绳饰要么太脆，要么用不了两周就松。于是创始团队决定自己编：从日本结绳的图谱入手，一种结一种结地练，把「能挂多久、拉多重、洗后会不会变形」写进记录本。</p>
+        <p>十二年过去，这本记录本变成了工坊的编绳手册，也变成了縄艺帝国的教学体系。我们保留了最初的做法：每个新结法必须经过三位编绳师独立完成、互相检查，才能进入课程词条。慢，但稳定。</p>
+        <p>今天的縄艺帝国同时做三件事：编绳课程教学、绳艺家居小批量制作、以及为独立手作人提供可追溯的麻绳材料。我们不追求把绳艺做成流量符号，只希望它能在更多人的日常里待得久一点。</p>
+        <p>如果你也在找一门可以安静下来的手艺，縄艺帝国的门一直开着。带上手，带上一颗愿意重复练习的心，剩下的交给绳。</p>
+      </div>
+      <blockquote class="quote">
+        <p>「绳结不会骗人。你打了多少遍，成品就会替你回答多少遍。」</p>
+        <footer>—— 縄艺帝国创始人 · 沈砚舟</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题：动手之前先弄清楚</h2>
+        <p>关于手工编绳与日本结绳，学员问得最多的几个问题，縄艺帝国统一整理在这里。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础几天能学会一种结法？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本结与平结属于入门结法，按縄艺帝国的课程节奏，每天练习二十分钟，三天左右可以稳定完成。关键是追求「每次结形一致」，而不是一次做很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">麻绳和蜡绳怎么选？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>做家居收纳、挂帘、杯垫，选天然麻绳，质感粗粝、耐看；做手环、钥匙绳、项链等随身配饰，选蜡绳，表面光滑、不易起毛、打结更服帖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">编好的绳艺作品可以水洗吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>麻绳类成品建议局部清洁，用微湿布擦拭后阴干，避免浸泡和暴晒；蜡绳成品可用清水轻冲，但不要用碱性清洁剂，以免蜡层脱落。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">绳端起毛、变旧了怎么办？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是天然纤维的正常旧化。轻度起毛顺纹压平即可，无需剪除；若绳端明显松散，可用蜂蜡轻擦收口处再重新打一个本结，就能继续使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">縄艺帝国提供成品定制吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提供。我们接受家居绳艺与活动礼品的定制，起订量不高，但会先做一件样品确认绳材、颜色与结形，再进入正式制作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">加入縄艺帝国，从一根绳开始</h2>
+          <p>无论你想系统学习手工编绳，还是定制一批绳艺家居，都可以先留下联系方式。我们的编绳顾问会在两个工作日内回复，附上适合你的课程或打样方案。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" type="button" id="openModal">预约课程与定制</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div>
+          <ul class="feature-list" style="gap:12px;">
+            <li style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#eef4f3;">
+              <strong style="color:#fff;">线下工坊</strong>
+              <span style="color:#cfe0de;">每周六下午开设日本结绳体验课，十二人小班。</span>
+            </li>
+            <li style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#eef4f3;">
+              <strong style="color:#fff;">材料供应</strong>
+              <span style="color:#cfe0de;">麻绳与蜡绳按卷供应，支持小批量分装。</span>
+            </li>
+            <li style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#eef4f3;">
+              <strong style="color:#fff;">合作咨询</strong>
+              <span style="color:#cfe0de;">展览、市集与品牌联名均可洽谈。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>縄艺帝国</h4>
+        <p>縄艺帝国专注手工编绳与日本结绳技法，提供天然麻绳材质、绳艺家居、编绳课程与匠人故事，让绳艺成为耐用的生活方式。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#craft">绳艺美学</a></li>
+          <li><a href="#codex">绳结词条</a></li>
+          <li><a href="#materials">材质与工艺</a></li>
+          <li><a href="#story">匠人故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>学习与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">课程预约</a></li>
+          <li><a href="#contact">定制打样</a></li>
+          <li><a href="#codex">词条检索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络方式</h4>
+        <ul>
+          <li>邮箱：hello@sheng-yi-diguo.example</li>
+          <li>工坊：杭州市拱墅区编绳巷 6 号</li>
+          <li>开放时间：周三至周日 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 縄艺帝国 · 手工编绳与日本结绳品牌</span>
+      <span>天然麻绳 · 绳艺家居 · 编绳课程</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">预约课程与定制</h3>
+    <p>留下邮箱，縄艺帝国的编绳顾问会把课程表与打样说明发给你。</p>
+    <label for="contactEmail" style="font-size:.86rem;color:var(--ink-soft);display:block;margin-bottom:6px;">邮箱</label>
+    <input id="contactEmail" type="email" placeholder="you@example.com">
+    <div class="modal-actions">
+      <button type="button" id="modalCancel">关闭</button>
+      <button type="button" class="ok" id="modalOk">提交预约</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 词条筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.codex-card'));
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('q');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var textOk = !kw || (card.dataset.key + ' ' + card.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」筛选词条');
+    } else {
+      showToast('请输入关键词，如 麻绳、平结');
+    }
+  });
+  searchInput.addEventListener('keyup', function(e){
+    applyFilter();
+    if(e.key === 'Enter' && searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」筛选词条');
+    }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 有用 ';
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentList = document.getElementById('commentList');
+  toggleComments.addEventListener('click', function(){
+    var open = commentList.style.display !== 'none';
+    commentList.style.display = open ? 'none' : 'block';
+    toggleComments.setAttribute('aria-expanded', open ? 'false' : 'true');
+    toggleComments.textContent = open ? '展开 3 条留言' : '收起留言';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = btn.nextElementSibling;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 预约弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var contactEmail = document.getElementById('contactEmail');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modalMask.classList.add('open');
+    modalMask.setAttribute('aria-hidden','false');
+    contactEmail.focus();
+  });
+  function closeModal(){
+    modalMask.classList.remove('open');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  modalOk.addEventListener('click', function(){
+    var v = contactEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请填写有效的邮箱地址');
+      contactEmail.focus();
+      return;
+    }
+    closeModal();
+    showToast('预约已提交，顾问将尽快联系你');
+    contactEmail.value = '';
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['top','craft','codex','materials','story','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function highlight(){
+    var y = window.scrollY + 120, current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= y) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight);
+  highlight();
+})();
+</script>
+</body>
+</html>
