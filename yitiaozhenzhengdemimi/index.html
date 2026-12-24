@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秘密通道_密室逃脱剧情路线_隐藏机关解谜指南</title>
+<meta name="description" content="秘密通道主题体验品牌官网，提供密室逃脱剧情路线、隐藏机关解谜指南与门店预约，资深设计师解读秘密通道设计的空间逻辑与叙事节奏。">
+<meta name="keywords" content="秘密通道,密室逃脱,隐藏机关,解谜指南">
+<meta name="author" content="秘密通道">
+<meta property="og:title" content="秘密通道_密室逃脱剧情路线_隐藏机关解谜指南">
+<meta property="og:description" content="秘密通道主题体验品牌官网，解读隐藏机关与剧情路线设计，支持门店预约与解谜指南查阅。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.mimichannel.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3b4d'/%3E%3Cpath d='M16 46V18h8l8 14 8-14h8v28h-7V30l-6 10h-6l-6-10v16z' fill='%23e8b04b'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "秘密通道",
+  "url": "https://www.mimichannel.example/",
+  "description": "秘密通道主题体验品牌，专注密室逃脱剧情路线与隐藏机关解谜设计。",
+  "logo": "https://www.mimichannel.example/logo.png",
+  "foundingDate": "2018-06-01",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "静安区汉中路 188 号 B 座 4 层"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-21-5555-0188",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "秘密通道",
+  "url": "https://www.mimichannel.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mimichannel.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#14232e;
+  --ink-2:#2c4150;
+  --brand:#1f3b4d;
+  --brand-2:#2e5a73;
+  --accent:#e8b04b;
+  --accent-2:#c98f2c;
+  --paper:#f4f6f8;
+  --line:#d6dee4;
+  --muted:#5c6f7c;
+  --ok:#2f7d5d;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,35,46,.10);
+  --shadow-sm:0 4px 14px rgba(20,35,46,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--accent);color:var(--ink);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h2{font-size:clamp(1.45rem,1.4vw + 1.05rem,2.1rem);}
+h3{font-size:clamp(1.05rem,.6vw + .9rem,1.28rem);}
+p{margin:0 0 1em;}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#eef4f8;
+  font-size:.82rem;
+  text-align:center;
+  padding:.5rem 1rem;
+}
+.topbar span{color:var(--accent);font-weight:700;}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,248,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;color:var(--brand);
+  letter-spacing:.06em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:var(--brand);color:var(--accent);
+  display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97);}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .22s ease,color .22s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e2ecf2;color:var(--brand);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* 通用容器 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+section{padding:clamp(2.4rem,4vw,4.2rem) 0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head p{color:var(--muted);margin-bottom:0;}
+
+/* Hero */
+.hero{
+  position:relative;padding:0;overflow:hidden;
+  background:linear-gradient(160deg,#12222d 0%,#1f3b4d 55%,#2e5a73 100%);
+  color:#eaf2f7;
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding-top:clamp(2.6rem,5vw,4.6rem);padding-bottom:clamp(2.6rem,5vw,4.6rem);
+}
+.hero h1{
+  font-size:clamp(1.8rem,3.2vw + .8rem,3rem);
+  color:#fff;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{color:#c6d7e2;font-size:clamp(.98rem,.4vw + .9rem,1.1rem);max-width:34em;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.94rem;cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--accent);color:#22282b;box-shadow:0 8px 22px rgba(232,176,75,.32);}
+.btn-primary:hover{background:#f3c069;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2f7;border-color:rgba(255,255,255,.3);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.8rem 1rem;font-size:.82rem;color:#dbe8f0;
+  background:linear-gradient(to top,rgba(10,20,27,.88),rgba(10,20,27,0));
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:1.8rem;max-width:30rem;
+}
+.stats div{background:rgba(255,255,255,.07);border-radius:12px;padding:.7rem .8rem;border:1px solid rgba(255,255,255,.12);}
+.stats b{display:block;font-size:1.3rem;color:var(--accent);line-height:1.2;}
+.stats span{font-size:.78rem;color:#b9cdda;}
+
+/* 概览卡片 */
+.overview-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cad6;
+}
+.card h3{color:var(--brand);margin-bottom:.35rem;}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;
+  background:#e7eff4;color:var(--brand-2);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+
+/* 路线筛选 */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;
+  font-size:.9rem;background:#fff;color:var(--ink);min-width:12rem;
+}
+.search-box input::placeholder{color:#93a4b1;}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand-2);color:#fff;
+  padding:.5rem 1.05rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand);}
+.route-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem;
+}
+.route-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.route-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.route-card.is-hidden{display:none;}
+.route-thumb{position:relative;overflow:hidden;}
+.route-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.route-card:hover .route-thumb img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(20,35,46,.82);color:var(--accent);
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.route-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.45rem;}
+.route-body h3{margin:0;font-size:1.06rem;color:var(--brand);}
+.route-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.75rem;flex-wrap:wrap;}
+.route-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1;}
+.route-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:.5rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#f8fafb;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .7rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.icon-btn:hover{background:#eaf1f5;border-color:#b9cad6;}
+.icon-btn.is-liked{background:#fdeaea;border-color:#e9b3b3;color:#b64545;}
+.icon-btn.is-saved{background:#eaf5ef;border-color:#b6d8c7;color:var(--ok);}
+.icon-btn:active{transform:scale(.95);}
+.no-result{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.no-result.show{display:block;}
+
+/* 解谜指南 */
+.guide{
+  background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.guide-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.accordion{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fbfcfd;}
+.acc-item + .acc-item{border-top:1px solid var(--line);}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s ease;
+}
+.acc-btn:hover{background:#eef4f7;}
+.acc-btn .arrow{color:var(--accent-2);font-size:.9rem;transition:transform .25s ease;}
+.acc-btn[aria-expanded="true"] .arrow{transform:rotate(90deg);}
+.acc-panel{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  font-size:.92rem;color:var(--muted);padding:0 1.1rem;
+}
+.acc-panel p{margin:.85rem 0;}
+.acc-item.open .acc-panel{max-height:22rem;}
+.guide-aside{
+  background:linear-gradient(165deg,#1f3b4d,#2e5a73);color:#e6f0f6;
+  border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);
+}
+.guide-aside h3{color:#fff;}
+.guide-aside ul{padding-left:1.1rem;margin:0 0 1rem;font-size:.92rem;color:#c9dce7;}
+.guide-aside li{margin-bottom:.5rem;}
+.guide-aside .tip{
+  font-size:.84rem;color:#a9c3d2;border-top:1px solid rgba(255,255,255,.16);
+  padding-top:.85rem;margin:0;
+}
+
+/* 品牌故事 / 时间线 */
+.timeline{position:relative;margin-top:1.5rem;padding-left:1.4rem;}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--accent),#c9d8e2);
+}
+.tl-item{position:relative;padding-bottom:1.4rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.22rem;top:.5rem;width:11px;height:11px;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px #e6d3ad;
+}
+.tl-item h3{font-size:1rem;color:var(--brand);margin-bottom:.25rem;}
+.tl-item time{font-size:.78rem;color:var(--accent-2);font-weight:700;letter-spacing:.08em;}
+.tl-item p{font-size:.92rem;color:var(--muted);margin:.25rem 0 0;}
+
+/* 图集 */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.gallery figure{
+  margin:0;border-radius:var(--radius);overflow:hidden;position:relative;
+  box-shadow:var(--shadow-sm);cursor:zoom-in;background:#fff;
+}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%;transition:transform .5s ease,filter .4s ease;}
+.gallery figure:hover img{transform:scale(1.07);filter:saturate(1.1);}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem .8rem .65rem;
+  font-size:.8rem;color:#fff;background:linear-gradient(to top,rgba(15,28,37,.9),rgba(15,28,37,0));
+}
+
+/* 评论区 */
+.comments{background:#fff;border-top:1px solid var(--line);}
+.comment-list{display:grid;gap:1rem;margin-bottom:1.2rem;}
+.comment{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;background:#fbfcfd;
+}
+.comment header{display:flex;justify-content:space-between;gap:.8rem;font-size:.84rem;color:var(--muted);margin-bottom:.4rem;}
+.comment strong{color:var(--brand);font-size:.95rem;}
+.comment p{margin:0 0 .6rem;font-size:.93rem;color:var(--ink-2);}
+.comment-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+.reply{display:none;margin-top:.8rem;padding-left:1rem;border-left:2px solid #e2eaef;font-size:.88rem;color:var(--muted);}
+.comment.open .reply{display:block;}
+.comment-form{display:flex;flex-direction:column;gap:.7rem;}
+.comment-form textarea{
+  width:100%;min-height:88px;resize:vertical;border:1px solid var(--line);
+  border-radius:12px;padding:.7rem .9rem;font-family:inherit;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.comment-form button{align-self:flex-start;}
+
+/* 页脚 */
+.site-footer{
+  background:#12222d;color:#b8cbd7;padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+  padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#b8cbd7;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.footer-brand p{max-width:26em;color:#8ea5b4;font-size:.88rem;}
+.copyright{
+  padding-top:1.1rem;font-size:.82rem;color:#7e94a3;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 悬浮工具 */
+.toolbar{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.tool-btn{
+  width:46px;height:46px;border-radius:14px;border:0;cursor:pointer;
+  background:#fff;color:var(--brand);box-shadow:var(--shadow-sm);
+  font-size:1.05rem;display:grid;place-items:center;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+.tool-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px);}
+.tool-btn.hidden{opacity:0;pointer-events:none;transform:translateY(8px);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem;}
+  .overview-grid{grid-template-columns:repeat(2,1fr);}
+  .guide-grid{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    width:100%;display:none;border-top:1px solid var(--line);
+    padding-top:.7rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .8rem;}
+  .overview-grid{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .search-box{width:100%;margin-left:0;}
+  .search-box input{width:100%;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{right:.7rem;bottom:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">本期限定：<span>秘密通道</span> 新路线《灰阶回廊》已开放预约，周末场次紧张，建议提前 48 小时锁定。</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="秘密通道 首页">
+      <span class="mark" aria-hidden="true">秘</span>
+      <span>秘密通道</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">品牌概览</a></li>
+        <li><a href="#routes">剧情路线</a></li>
+        <li><a href="#guide">解谜指南</a></li>
+        <li><a href="#story">幕后故事</a></li>
+        <li><a href="#gallery">机关图集</a></li>
+        <li><a href="#comments">体验者说</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Hidden Passage · Since 2018</span>
+        <h1 id="heroTitle">一条真正的<em>秘密通道</em>，从入口开始就在讲故事</h1>
+        <p class="lead">秘密通道不是一间摆满锁具的房间，而是一段被设计过的空间叙事。我们用机关节奏、光影层次与声场变化，让每一次推门都成为剧情的一部分。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#routes">查看剧情路线</a>
+          <a class="btn btn-ghost" href="#guide">阅读解谜指南</a>
+        </div>
+        <div class="stats" role="list">
+          <div role="listitem"><b>18</b><span>条原创秘密通道</span></div>
+          <div role="listitem"><b>9.4</b><span>体验者平均评分</span></div>
+          <div role="listitem"><b>42min</b><span>单场核心解谜时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?auto=format&fit=crop&w=1000&q=70" alt="秘密通道入口处的暗门与暖色壁灯，门缝透出微弱光线" loading="eager" width="1000" height="750">
+        <figcaption>《灰阶回廊》入口实景：单向解读门与隐藏式门吸结构</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌概览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Overview</span>
+        <h2 id="overviewTitle">我</h2>
+        <h2>我们如何设计一条秘密通道</h2>
+        <p>秘密通道的核心不是“找到出口”，而是让玩家在有限空间里完成一次完整的推理与协作。以下三件事，决定了每一条路线的可玩性。</p>
+      </div>
+      <div class="overview-grid">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>空间即线索</h3>
+          <p>秘密通道的门、墙、地板都可能成为信息载体。我们把墙体的厚度、门轴的磨损、灯罩的朝向都做成可读线索，避免把谜题孤立在道具上。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>节奏而非难度</h3>
+          <p>一条好路线会在二十分钟内完成三次情绪起伏：顺畅、受阻、豁然。秘密通道的机关顺序经过反复排练，确保团队沟通始终处在低压状态。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>安全优先于奇观</h3>
+          <p>所有隐藏门、升降机关与暗格均采用双向开启与断电复位设计，通道内部保留应急照明与手动解锁位，奇观永远排在安全之后。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧情路线 -->
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Routes</span>
+        <h2 id="routesTitle">按难度与题材筛选你的秘密通道</h2>
+        <p>每条路线都标注了推荐人数、核心机关类型与解谜时长。点击标签筛选，或用搜索框直接查找你关心的关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="路线筛选">
+        <button class="chip is-active" data-filter="all">全部路线</button>
+        <button class="chip" data-filter="推理解谜">推理解谜</button>
+        <button class="chip" data-filter="机械机关">机械机关</button>
+        <button class="chip" data-filter="光影叙事">光影叙事</button>
+        <button class="chip" data-filter="多人协作">多人协作</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="routeSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索路线或机关名称…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="route-grid" id="routeGrid">
+
+        <article class="route-card" data-tags="推理解谜 光影叙事" data-keywords="灰阶回廊 暗门 光栅">
+          <div class="route-thumb">
+            <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=800&q=70" alt="灰阶回廊路线中的暗门走廊，黑白灰墙面与顶部长条灯带" loading="lazy" width="800" height="500">
+            <span class="badge">入门 · 60 分钟</span>
+          </div>
+          <div class="route-body">
+            <h3>灰阶回廊</h3>
+            <div class="route-meta"><span>2–6 人</span><span>光影叙事</span><span>推荐新手</span></div>
+            <p>以光栅与影温差作为主要线索，玩家需要在三段回廊中辨认同一条秘密通道的开口位置，适合第一次接触密室逃脱的团队。</p>
+            <div class="route-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-tags="机械机关 多人协作" data-keywords="钟摆密室 齿轮 传动">
+          <div class="route-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="钟摆密室内的金属齿轮传动装置与隐藏通道把手" loading="lazy" width="800" height="500">
+            <span class="badge">进阶 · 75 分钟</span>
+          </div>
+          <div class="route-body">
+            <h3>钟摆密室</h3>
+            <div class="route-meta"><span>4–8 人</span><span>机械机关</span><span>需分工</span></div>
+            <p>一条藏在钟楼墙体后的秘密通道，需要同步操作三组齿轮才能解锁。团队必须提前分配观察位与操作位。</p>
+            <div class="route-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">203</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-tags="推理解谜 光影叙事" data-keywords="无灯书房 暗格 书柜">
+          <div class="route-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="无灯书房路线中的整面书柜暗格与隐藏通道入口" loading="lazy" width="800" height="500">
+            <span class="badge">进阶 · 70 分钟</span>
+          </div>
+          <div class="route-body">
+            <h3>无灯书房</h3>
+            <div class="route-meta"><span>3–6 人</span><span>推理解谜</span><span>氛围强</span></div>
+            <p>书房只在特定时刻亮灯，秘密通道的入口藏在整面书柜之后。线索散落在书脊顺序与抽屉暗格之间。</p>
+            <div class="route-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">167</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-tags="机械机关" data-keywords="折叠车厢 隐藏门 拉杆">
+          <div class="route-thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="折叠车厢路线的金属拉杆与隐藏门控制台" loading="lazy" width="800" height="500">
+            <span class="badge">高难 · 80 分钟</span>
+          </div>
+          <div class="route-body">
+            <h3>折叠车厢</h3>
+            <div class="route-meta"><span>2–5 人</span><span>机械机关</span><span>强逻辑</span></div>
+            <p>一节被折叠的旧式车厢，秘密通道随拉杆顺序逐段打开。错误操作会触发复位，考验团队的记录能力。</p>
+            <div class="route-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">142</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-tags="光影叙事 多人协作" data-keywords="雾港灯塔 潮汐 声场">
+          <div class="route-thumb">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="雾港灯塔路线的潮汐声场与地下秘密通道水道" loading="lazy" width="800" height="500">
+            <span class="badge">进阶 · 70 分钟</span>
+          </div>
+          <div class="route-body">
+            <h3>雾港灯塔</h3>
+            <div class="route-meta"><span>4–6 人</span><span>光影叙事</span><span>听音定位</span></div>
+            <p>潮汐声场覆盖整间机房，秘密通道的方位要靠声音反射来判断。适合对沉浸感和听觉线索敏感的玩家。</p>
+            <div class="route-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">119</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card" data-tags="推理解谜 机械机关" data-keywords="双面画廊 镜像 暗门">
+          <div class="route-thumb">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="双面画廊路线中的镜像装置与隐藏通道墙面" loading="lazy" width="800" height="500">
+            <span class="badge">高难 · 90 分钟</span>
+          </div>
+          <div class="route-body">
+            <h3>双面画廊</h3>
+            <div class="route-meta"><span>3–7 人</span><span>推理解谜</span><span>镜像逻辑</span></div>
+            <p>画廊两侧是同一空间的镜像，秘密通道的入口只在镜像重叠的瞬间显现。对空间想象力是一次扎实的考验。</p>
+            <div class="route-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="count">175</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult" role="status">没有找到匹配的秘密通道路线，换个关键词试试，或查看全部路线。</div>
+    </div>
+  </section>
+
+  <!-- 解谜指南 -->
+  <section id="guide" class="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">进入秘密通道之前，值得知道的四件事</h2>
+        <p>阅读这些要点不会剧透具体谜题，但能让你更快进入状态，把注意力留给真正重要的线索。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="accordion" id="accordion">
+          <div class="acc-item">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span>如何判断一处墙面可能藏着秘密通道？</span>
+              <span class="arrow" aria-hidden="true">›</span>
+            </button>
+            <div class="acc-panel"><p>先看门缝与踢脚线是否连续，再看灯光的落点是否被截断。真正的秘密通道往往会在墙角留下轻微的阴影断层，而不是明显的铰链或把手。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span>机关没有反应，是不是我们做错了？</span>
+              <span class="arrow" aria-hidden="true">›</span>
+            </button>
+            <div class="acc-panel"><p>多数机械机关存在“等待确认”的短延迟，操作完成后请保持两到三秒不动。若仍无响应，先检查是否有人误触了复位位，再考虑逻辑层面的问题。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span>小团队应该怎么分工？</span>
+              <span class="arrow" aria-hidden="true">›</span>
+            </button>
+            <div class="acc-panel"><p>建议固定一名记录者、一名观察者和一名操作者。记录者负责把已确认的线索写在白板或纸面上，避免团队在同一问题上反复消耗时间。</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span>遇到卡点可以使用提示吗？</span>
+              <span class="arrow" aria-hidden="true">›</span>
+            </button>
+            <div class="acc-panel"><p>可以。每场有三次分级提示，第一次只给方向，第二次给范围，第三次给具体操作。秘密通道鼓励团队先独立尝试十五分钟，再使用提示。</p></div>
+          </div>
+        </div>
+        <aside class="guide-aside">
+          <h3>体验前三分钟建议</h3>
+          <ul>
+            <li>先绕场一周，把出口方向与电源位置记在心里。</li>
+            <li>不要急着动手，先确认哪些物件是固定的。</li>
+            <li>把声音当作线索来源，通道内部常有低频提示音。</li>
+            <li>每次机关成功，立刻复盘刚才的动作顺序。</li>
+          </ul>
+          <p class="tip">以上建议适用于全部秘密通道路线，闭园后我们的设计师会继续检视每一次机关的触发数据。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 幕后故事 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Behind the Passage</span>
+        <h2 id="storyTitle">从一间旧仓库，到十八条秘密通道</h2>
+        <p>秘密通道的每一条路线都经历三轮打样与两轮整场彩排，以下是我们走过的几个关键节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2018-06">2018 年 6 月</time>
+          <h3>第一间实验舱落地</h3>
+          <p>在静安的一处旧仓库里，我们搭起了 36 平方米的第一间实验舱，测试墙体隐藏门的开合手感与安全复位。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2020-03">2020 年 3 月</time>
+          <h3>确立声场先行原则</h3>
+          <p>团队把提示音纳入机关设计流程，声音不再只是氛围，而是玩家判断秘密通道方位的核心依据之一。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2022-11">2022 年 11 月</time>
+          <h3>光影叙事体系成型</h3>
+          <p>《灰阶回廊》上线，验证了以光栅和影温差作为主线索的可行性，也成为后续多条路线的设计母题。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>十八条秘密通道开放</h3>
+          <p>目前全部十八条路线已完成安全复核，单场平均解谜时长稳定在四十二分钟，团队协作评分持续上升。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 机关图集 -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Gallery</span>
+        <h2 id="galleryTitle">机关与通道的细节图集</h2>
+        <p>这些细节在实景中往往只停留几秒，却决定了一次体验的完成度。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=70" alt="秘密通道中的隐藏门把手与磨损边缘特写" loading="lazy" width="600" height="600">
+          <figcaption>隐藏门把手：只露出半枚拇指位</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=600&q=70" alt="秘密通道尽头的应急照明灯与单向解读门" loading="lazy" width="600" height="600">
+          <figcaption>应急照明确保通道内部始终可读</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=600&q=70" alt="机关控制台上的齿轮与滑块组件特写" loading="lazy" width="600" height="600">
+          <figcaption>滑块组件，误差控制在两毫米以内</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=600&q=70" alt="穹顶空间内投射出秘密通道方向的装饰线索" loading="lazy" width="600" height="600">
+          <figcaption>装饰线索：方向藏在图案的重复里</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验者说 -->
+  <section id="comments" class="comments" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2 id="commentsTitle">体验者怎么说</h2>
+        <p>以下评论来自现场体验后的真实反馈整理，点击“展开回复”查看设计师的补充说明。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <header><strong>沈之遥</strong><span>《灰阶回廊》体验者</span></header>
+          <p>第一次玩秘密通道主题，没想到线索会藏在灯光里。团队卡了十分钟，最后靠影子方向一次通关，回看那段路特别有成就感。</p>
+          <div class="comment-actions">
+            <button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button>
+          </div>
+          <div class="reply"><p>设计师回复：光栅角度的设计初衷正是让“看到影子”成为推理起点，而不是依赖道具说明书。</p></div>
+        </article>
+        <article class="comment">
+          <header><strong>罗一川</strong><span>《钟摆密室》体验者</span></header>
+          <p>齿轮同步那一段非常考验配合，我们四个人分两组试了三次才成功。秘密通道打开的瞬间，整个房间的声音都变了，很值。</p>
+          <div class="comment-actions">
+            <button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button>
+          </div>
+          <div class="reply"><p>设计师回复：声场变化是刻意设计的完成反馈，帮助团队确认机关已经触发，而不用反复试错。</p></div>
+        </article>
+        <article class="comment">
+          <header><strong>顾南枝</strong><span>《无灯书房》体验者</span></header>
+          <p>书柜那一段我一度以为要搬书，其实是书脊顺序。提示老师给得很温和，既没有直接说答案，也让我们重新找回了节奏。</p>
+          <div class="comment-actions">
+            <button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button>
+          </div>
+          <div class="reply"><p>设计师回复：书房路线刻意避免体力操作，重点从动手转向观察，适合节奏偏慢的小团队。</p></div>
+        </article>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <label for="commentText" style="font-weight:700;font-size:.92rem;color:var(--brand);">留下你的体验记录</label>
+        <textarea id="commentText" placeholder="写下你在秘密通道里最难忘的一个瞬间…" required></textarea>
+        <button class="btn btn-primary" type="submit">发布体验</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>秘密通道</h3>
+        <p>专注密室逃脱剧情路线与隐藏机关设计的体验品牌。每一条秘密通道都经过安全复核与整场彩排，期待与你一起推开下一道暗门。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#routes">剧情路线</a></li>
+          <li><a href="#guide">解谜指南</a></li>
+          <li><a href="#story">幕后故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <ul>
+          <li>上海市静安区汉中路 188 号 B 座 4 层</li>
+          <li>预约电话：021-5555-0188</li>
+          <li>营业时间：10:00 – 22:30</li>
+          <li>建议提前 48 小时预约周末场次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 秘密通道 · 保留所有权利</span>
+      <span>秘密通道 · 隐藏机关 · 解谜指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar" aria-label="页面工具">
+  <button class="tool-btn" id="copyBtn" type="button" title="复制链接" aria-label="复制页面链接">🔗</button>
+  <button class="tool-btn hidden" id="topBtn" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      document.querySelectorAll('.main-nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 路线筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.route-card');
+  var searchInput = document.getElementById('routeSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = card.getAttribute('data-keywords') || '';
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var body = card.querySelector('p').textContent.toLowerCase();
+      var text = (tags + ' ' + kw + ' ' + title + ' ' + body).toLowerCase();
+      var passTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var passQuery = (!q) || text.indexOf(q) > -1;
+      if(passTag && passQuery){
+        card.classList.remove('is-hidden');
+        visible++;
+      }else{
+        card.classList.add('is-hidden');
+      }
+    });
+    noResult.classList.toggle('show', visible === 0);
+    if(visible === 0 && q){
+      showToast('未找到匹配的路线，请更换关键词');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        countEl.textContent = String(n - 1);
+        btn.classList.remove('is-liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        countEl.textContent = String(n + 1);
+        btn.classList.add('is-liked');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已为这条秘密通道点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.classList.remove('is-saved');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('is-saved');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('收藏成功，可在到店时出示');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.acc-panel');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 评论回复展开 */
+  document.querySelectorAll('.reply-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var comment = btn.closest('.comment');
+      var open = comment.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起回复' : '展开回复';
+    });
+  });
+
+  /* 发布评论 */
+  var commentForm = document.getElementById('commentForm');
+  var commentText = document.getElementById('commentText');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = commentText.value.trim();
+    if(!text){ return; }
+    var article = document.createElement('article');
+    article.className = 'comment';
+    article.innerHTML = '<header><strong>我的体验</strong><span>刚刚</span></header><p></p><div class="comment-actions"><button class="icon-btn reply-toggle" type="button" aria-expanded="false">展开回复</button></div><div class="reply"><p>设计师回复：感谢记录，你的反馈会被纳入下一次秘密通道的机关复盘中。</p></div>';
+    article.querySelector('p').textContent = text;
+    var tgl = article.querySelector('.reply-toggle');
+    tgl.addEventListener('click', function(){
+      var open = article.classList.toggle('open');
+      tgl.setAttribute('aria-expanded', open ? 'true' : 'false');
+      tgl.textContent = open ? '收起回复' : '展开回复';
+    });
+    commentList.appendChild(article);
+    commentText.value = '';
+    showToast('体验已发布，感谢分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.remove('hidden'); }
+    else{ topBtn.classList.add('hidden'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
